@@ -6,7 +6,7 @@
 
  ## Projects  
 
- ### [1. EDA](/1_EDA/) - Exploratory Data Analysis  
+ ### [1_EDA](/1_EDA/) - Exploratory Data Analysis  
 
  ![Project 1 Overview](/Images/1_1_Project1_EDA.png)  
 
