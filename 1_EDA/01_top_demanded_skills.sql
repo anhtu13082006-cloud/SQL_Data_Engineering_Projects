@@ -6,6 +6,7 @@ Question: What are the most in-demand skills for data engineers?
 - Why? Retrieves the top 10 skills with the highest demand in the remote job market,
     providing insights into the most valuable skills for data engineers seeking remote work
 
+
 Câu hỏi: Những kỹ năng được yêu cầu nhiều nhất đối với kỹ sư dữ liệu là gì?
 - Kết hợp job postings để inner join bảng giống như truy vấn 2
 - Xác định 10 kỹ năng được yêu cầu nhiều nhất cho kỹ sư dữ liệu
@@ -43,6 +44,7 @@ Key takeaways:
 - Big data tools like Spark continue to be highly valued
 - Data pipeline tools (Airflow, Snowflake, Databricks) show growing demand
 - Java and GCP round out the top 10 most requested skills
+
 
 Dưới đây là phân tích các kỹ năng được yêu cầu nhiều nhất đối với kỹ sư dữ liệu:
 SQL và Python vẫn là những kỹ năng được săn đón nhất, với khoảng 29.000 tin tuyển dụng mỗi kỹ năng - gần gấp đôi so với kỹ năng xếp sau.
