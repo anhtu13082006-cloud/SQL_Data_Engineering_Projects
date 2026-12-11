@@ -55,26 +55,26 @@ Takeaway: While the very top-paying skill (Rust) still has less demand than majo
     This suggests that learning tools like Terraform, Golang, Spring, Neo4j, 
     and especially core data engineering tools (Airflow, Kubernetes) provides a strong balance between compensation and marketability.
 
-Kỹ năng trả lương cao nhất cho Data Engineer
+Kỹ năng trả lương cao nhất cho Data Engineer:
 
 Điểm chính:
-
-Rust đứng đầu về lương, với mức trung vị 210.000 USD, nhưng nhu cầu còn hạn chế (232 tin tuyển dụng).
-Terraform và Golang đều có lương trung vị 184.000 USD, và nhu cầu khá cao: Terraform có 3.248 tin, Golang có 912 tin.
-Các kỹ năng khác có cả lương cao lẫn nhu cầu từ trung bình đến cao:
-Spring: lương trung vị 175.500 USD (364 tin)
-Neo4j: 170.000 USD (277 tin)
-GDPR: 169.600 USD (582 tin)
-GraphQL: 167.500 USD (445 tin)
-Kubernetes: 150.500 USD (4.202 tin)
-Airflow: 150.000 USD (9.996 tin)
-Bitbucket, Ruby, Redis, Ansible và Jupyter cũng nằm trong top 25 về lương, mỗi kỹ năng có hàng trăm tin tuyển dụng.
-Hầu hết các kỹ năng trong danh sách không còn là ngoại lệ thống kê chỉ có vài tin. Nhiều kỹ năng có nhu cầu ổn định.
+- Rust đứng đầu về lương, với mức trung vị 210.000 USD, nhưng nhu cầu còn hạn chế (232 tin tuyển dụng).
+- Terraform và Golang đều có lương trung vị 184.000 USD, và nhu cầu khá cao: Terraform có 3.248 tin, Golang có 912 tin.
+- Các kỹ năng khác có cả lương cao lẫn nhu cầu từ trung bình đến cao:
+    - Spring: lương trung vị 175.500 USD (364 tin)
+    - Neo4j: 170.000 USD (277 tin)
+    - GDPR: 169.600 USD (582 tin)
+    - GraphQL: 167.500 USD (445 tin)
+    - Kubernetes: 150.500 USD (4.202 tin)
+    - Airflow: 150.000 USD (9.996 tin)
+- Bitbucket, Ruby, Redis, Ansible và Jupyter cũng nằm trong top 25 về lương, mỗi kỹ năng có hàng trăm tin tuyển dụng.
+- Hầu hết các kỹ năng trong danh sách không còn là ngoại lệ thống kê chỉ có vài tin. Nhiều kỹ năng có nhu cầu ổn định.
 
 Kết luận: Dù Rust trả lương cao nhất nhưng ít tin tuyển hơn nhiều công cụ cloud và dữ liệu lớn. 
     Phần lớn các kỹ năng trả lương cao đều có cả mức lương tốt lẫn nhu cầu đáng kể. 
     Vì vậy, học Terraform, Golang, Spring, Neo4j, và đặc biệt là các công cụ lõi của Data Engineering như Airflow và Kubernetes, 
     sẽ cân bằng tốt giữa thu nhập và khả năng xin việc.
+
 ┌───────────┬───────────────┬──────────────┐
 │  skills   │ median_salary │ demand_count │
 │  varchar  │    double     │    int64     │
