@@ -10,8 +10,8 @@ Câu hỏi: Những kỹ năng tối ưu nhất cho các kỹ sư dữ liệu l�
 - Tạo một cột xếp hạng kết hợp giữa số lượng nhu cầu và mức lương trung bình để xác định những kỹ năng giá trị nhất.
 - Chỉ tập trung vào các vị trí Kỹ sư Dữ liệu làm việc từ xa với mức lương hàng năm được chỉ định.
 - Tại sao?
-- Cách tiếp cận này làm nổi bật những kỹ năng vừa cân bằng giữa nhu cầu thị trường và phần thưởng tài chính. Nó đánh giá đúng các kỹ năng cốt lõi thay vì để các kỹ năng hiếm, ngoại lệ làm sai lệch kết quả.
-- Biến đổi log tự nhiên đảm bảo rằng cả các kỹ năng có lương cao lẫn nhu cầu phổ biến đều được thể hiện là những kỹ năng thực tế và đáng học nhất cho sự nghiệp kỹ sư dữ liệu.
+    - Cách tiếp cận này làm nổi bật những kỹ năng vừa cân bằng giữa nhu cầu thị trường và phần thưởng tài chính. Nó đánh giá đúng các kỹ năng cốt lõi thay vì để các kỹ năng hiếm, ngoại lệ làm sai lệch kết quả.
+    - Biến đổi log tự nhiên đảm bảo rằng cả các kỹ năng có lương cao lẫn nhu cầu phổ biến đều được thể hiện là những kỹ năng thực tế và đáng học nhất cho sự nghiệp kỹ sư dữ liệu.
 */
 
 SELECT 
@@ -62,6 +62,33 @@ Databases & Cloud:
 Summary:
 Skills that consistently appear near the top balance a strong combination of market demand (job security) and financial benefit. 
     Python, SQL, AWS, Spark, Airflow, and Terraform are particularly strategic for both immediate opportunities and longer-term career growth in data engineering.
+
+
+Đây là bảng phân tích các kỹ năng tối ưu nhất cho Data Engineer, dựa trên cả nhu cầu tuyển dụng cao lẫn mức lương cao:
+
+Kỹ năng hàng đầu theo điểm tối ưu:
+- Terraform dẫn đầu với lương trung vị 184.000 USD và 193 tin tuyển dụng, đạt điểm tối ưu cao nhất.
+- Python và SQL áp đảo về nhu cầu (mỗi kỹ năng hơn 1.100 tin), với lương trung vị lần lượt là 135.000 USD và 130.000 USD.
+- AWS (783 tin, trung vị 137.000 USD), Spark (503 tin, 140.000 USD) và Airflow (386 tin, 150.000 USD) đều là các công nghệ cloud và dữ liệu lớn được săn đón.
+- Kafka có mức lương cao (trung vị 145.000 USD) và nhu cầu ổn định (292 tin).
+- Các công cụ như Snowflake, Azure và Databricks mỗi cái có 250 đến 475 tin, lương trung vị từ 128.000 đến 137.000 USD.
+
+Công cụ DevOps và kỹ thuật:
+- Airflow (150.000 USD), Kubernetes (150.500 USD) và Docker (135.000 USD) nổi bật nhờ kết hợp tốt giữa nhu cầu và lương cao.
+- Git (140.000 USD, 208 tin) và GitHub (135.000 USD, 127 tin) được dùng rộng rãi và có mức lương cạnh tranh.
+
+Ngôn ngữ lập trình đáng chú ý:
+- Java (303 tin, trung vị 135.000 USD) và Scala (247 tin, 137.000 USD) vẫn là lựa chọn mạnh cho các vị trí Data Engineer lương cao.
+- Go (140.000 USD, 113 tin) là một ngôn ngữ khác có mức lương rất tốt.
+
+Cơ sở dữ liệu và Cloud:
+- Redshift (130.000 USD, 274 tin), GCP (136.000 USD, 196 tin), Hadoop (135.000 USD, 198 tin), NoSQL (134.400 USD, 193 tin) và MongoDB (135.800 USD, 136 tin) giúp hoàn thiện bộ kỹ năng Data Engineering.
+- R, PySpark và BigQuery đều có mức lương cạnh tranh và đạt ngưỡng nhu cầu tối thiểu.
+
+Tóm tắt:
+Những kỹ năng thường xuyên đứng gần đầu danh sách cân bằng tốt giữa nhu cầu thị trường (sự ổn định công việc) và lợi ích tài chính. 
+    Python, SQL, AWS, Spark, Airflow và Terraform đặc biệt có giá trị chiến lược, vừa mở ra cơ hội việc làm ngay, vừa giúp phát triển sự nghiệp lâu dài trong ngành Data Engineering.
+
 ┌────────────┬───────────────┬──────────────┬─────────────────┬───────────────┐
 │   skills   │ median_salary │ demand_count │ ln_demand_count │ optimal_score │
 │  varchar   │    double     │    int64     │     double      │    double     │
