@@ -14,10 +14,3 @@
 
 **Skills:** Complex joins, aggregations, analytical functions, data quality validation  
 
-[2. WH_Mart_Build]() - Data Pipeline - Data Warehouse & Mart   
-
-[]()
-
-End-to-end ETL pipeline transforming raw CSV files into a star schema data warehouse and analytical data marts.
-
-**Skills:** Dimensional modeling, ETL pipeline development, data mart architecture, production practices  
