@@ -6,6 +6,7 @@ Question: What are the highest-paying skills for data engineers?
 - Why? Helps identify which skills command the highest compensation while also showing 
     how common those skills are, providing a more complete picture for skill development priorities
 
+
 Câu hỏi: Những kỹ năng trả lương cao nhất cho kỹ sư dữ liệu là gì?
 - Tính lương trung bình cho từng kỹ năng cần thiết trong các vị trí kỹ sư dữ liệu
 - Tập trung vào các vị trí làm từ xa có mức lương được ghi rõ
@@ -54,6 +55,7 @@ Takeaway: While the very top-paying skill (Rust) still has less demand than majo
     most of the top-paying skills have both solid salaries and significant demand. 
     This suggests that learning tools like Terraform, Golang, Spring, Neo4j, 
     and especially core data engineering tools (Airflow, Kubernetes) provides a strong balance between compensation and marketability.
+
 
 Kỹ năng trả lương cao nhất cho Data Engineer:
 
