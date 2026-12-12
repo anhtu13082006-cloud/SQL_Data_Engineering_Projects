@@ -20,5 +20,3 @@ LIMIT 10;
 
 SELECT (job_id::Varchar || '-'||company_id::Varchar) AS job_company_id
 FROM job_postings_fact
-
-LIMIT 10;
