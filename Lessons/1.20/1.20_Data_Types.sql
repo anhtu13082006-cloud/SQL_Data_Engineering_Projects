@@ -18,5 +18,10 @@ SELECT CAST(job_id AS VARCHAR), CAST(company_id AS VARCHAR)   -- ép thành chu�
 FROM job_postings_fact
 LIMIT 10;
 
-SELECT (job_id::Varchar || '-'||company_id::Varchar) AS job_company_id
+SELECT (job_id::VARCHAR || '-' || company_id::VARCHAR) AS job_company_id
 FROM job_postings_fact
+LIMIT 10;
+
+SELECT CAST(job_id AS VARCHAR) || '-' || CAST(company_id AS VARCHAR) AS job_company_id
+FROM job_postings_fact
+LIMIT 10;
