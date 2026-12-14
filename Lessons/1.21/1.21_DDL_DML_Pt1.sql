@@ -67,3 +67,8 @@ RENAME TO priority_roles;
 
 ALTER TABLE staging.priority_roles
 ALTER COLUMN priority_lvl TYPE INTEGER;
+
+SELECT column_name, data_type
+FROM information_schema.columns
+WHERE table_name = 'job_postings_fact';
+DESCRIBE job_postings_fact;

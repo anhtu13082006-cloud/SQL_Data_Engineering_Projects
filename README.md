@@ -2,7 +2,7 @@
 
  The following projects are a collection of SQL projects that I have worked on to pratice and reinforce my skills w/ data engineering tools.  
 
- > Click the project name below to view the tools I used to build these!  
+ >Click the project name below to view the tools I used to build these!  
 
  ## Projects  
 
